@@ -131,7 +131,7 @@ The backend and MySQL services are accessible internally within the Kubernetes c
 ## 7. Project Folder Structure
 
 
-![project folder structure output of ls -R  ](screenshot/projrct-file.png)
+![project folder structure output of ls -R  ](screenshot/project-file.png)
 
 
 
