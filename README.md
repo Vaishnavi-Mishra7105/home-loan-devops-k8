@@ -131,36 +131,7 @@ The backend and MySQL services are accessible internally within the Kubernetes c
 ## 7. Project Folder Structure
 
 
-home-loan-emi-kubernetes/
-│
-├── frontend/
-│   ├── Dockerfile
-│   ├── index.html
-│   ├── nginx.conf
-│   ├── package.json
-│   └── src/
-│
-├── backend/
-│   ├── Dockerfile
-│   ├── server.js
-│   ├── db.js
-│   ├── package.json
-│   └── sql/
-│       └── schema.sql
-│
-├── mysql/
-│   ├── Dockerfile
-│   └── init.sql
-│
-├── k8-1/
-│   ├── ns.yaml
-│   ├── frontend.yaml
-│   ├── backend.yaml
-│   └── sql.yaml
-│
-├── screenshots/
-│
-└── README.md
+![project folder structure output of ls -R  ](screenshot/projrct-file.png)
 
 
 
